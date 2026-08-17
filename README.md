@@ -1,3 +1,5 @@
+
+
 # Turborepo starter
 
 This is an official starter Turborepo.
@@ -21,6 +23,7 @@ This Turborepo includes the following packages/apps:
 - `@repo/ui`: a stub React component library shared by both `web` and `docs` applications
 - `@repo/eslint-config`: `eslint` configurations (includes `eslint-config-next` and `eslint-config-prettier`)
 - `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
+- `@repo/tailwind-config`: a shared Tailwind CSS configuration package
 
 Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
 
